@@ -1,8 +1,6 @@
-[Home](Home) • [Application](Architecture) • [Services](./svc_arch.html) • [Data](./data_arch.html)
-
-
 # Administration Tools
-The game and its resources are configured, monitored, and administered using a GUI interface called **Saskan Eyes**. It manages the following feature sets:
+
+The game and its resources are configured, monitored, and administered using a GUI interface called **Saskan Admin**. It manages the following feature sets:
 
 * Help screens and manuals, written in HTML and presented in a browser
 * Design diagrams and notes, stored as PDF, also presented in a browser
