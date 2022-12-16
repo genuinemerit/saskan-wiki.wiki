@@ -11,5 +11,6 @@
 [Application Architecture](Architecture)
 
 - [Services Architecure](Services_Architecture)
+- [Data Architecure](Data)
 
 [Development Notes](Notebook)
