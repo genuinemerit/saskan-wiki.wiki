@@ -1,8 +1,10 @@
 # Services Architecture
 
-See the application architecture page for an overview of what a [service-oriented application architecture](Services) does.
+See the application architecture Services page for an overview of what a [service-oriented application architecture](Services) does.
 
 The message-based services rely primarily on the Python Asyncio library. They are designed to be modular and extensible.
+
+![](https://i.imgur.com/nJPMI4N.png)
 
 Main categories of software components that manage the services:
  * [Metadata](Metadata)
