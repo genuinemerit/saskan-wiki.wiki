@@ -1,5 +1,3 @@
-[Home](Home) • [Application](Architecture) • [Services](./svc_arch.html) • [Data](./data_arch.html)
-
 * [Application Architecture](Architecture)
 	+ [Tech Stack](./app_stack.html)
         + [Admin Tools](./app_admin.html)+ [Services, Topics, Messages](./app_services.html)
