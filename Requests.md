@@ -4,7 +4,7 @@ A request is submitted to a channel by a message client, or initiated as part of
 
 The client software module sends requests to the approriate channel for that type of message.
 
-The server(a/k/a Message Broker or Message Controller) receives the request and routes it to the appropriate back-end service. The calls to appropriate content-based routers are documented in the metadata which describe how specific topics, plans, channels and messages work.
+The server (a/k/a Message Broker or Message Controller) receives the request and routes it to the appropriate back-end service. The calls to appropriate content-based routers are documented in the metadata which describe how specific topics, plans, channels and messages work.
 
 ![](https://i.imgur.com/jGkLztu.jpg)
 
