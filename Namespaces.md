@@ -2,6 +2,8 @@
 
 At present, data is persisted to Linux shared memory (`/dev/shm`), then archived back to the application `/save` directory as needed. Data is organized into namespaces, which are simply directories.
 
+![](https://i.imgur.com/ZgUM5LW.jpg)
+
 * **config**
   + System status flags.
   + App-deploy, build, install data.
