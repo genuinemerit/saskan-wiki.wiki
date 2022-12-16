@@ -1,6 +1,6 @@
 # Graph Data
 
-Some types of game data lend themselves to being structured in the form of a graph, also sometimes referred to as networked data. At present, there is an experimental class called "io\_graphs" that loads game data describing places, edited in the first instance in ODF spreadsheets and loaded into pandas data frames, then into a (networkx) graph data structure.
+Some types of game data lend themselves to being structured in the form of a graph, also sometimes referred to as networked data. At present, there is an experimental module called `io_graphs.py` that loads game data describing places, edited in the first instance in ODF spreadsheets and loaded into pandas data frames, then into a (networkx) graph data structure.
 
 The native python networkx library is used to create the graph data structures, which are persisted to the application's "data" namespace as a pickled object.
 
