@@ -1,6 +1,7 @@
 # Technology Stack
 
 Programming language: Python 3.10
+
 GUI engine: PyGame
 
 ![](https://i.imgur.com/t2tVbt5.jpg)
