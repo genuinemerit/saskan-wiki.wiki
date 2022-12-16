@@ -5,6 +5,9 @@ By and large, a topic is handled by a single service component across a single c
 Likewise, multiple topics can be handled on the same channel.
 
 
+![](https://i.imgur.com/poeaecb.jpg)
+
+
 The following topics are currently under consideration:
 
 * **Logging**. This topic has the wiretap module as its primary client. It is used to log messages and other information to a file or database. It is also used to send messages to the console in order to report on debug/trace/info event, errors, warnings, or failures.
