@@ -1,7 +1,4 @@
-[Home](Home) •
- [Application](Application) •
- [Services](./svc_arch.html) •
- [Data](./data_arch.html)
+[Home](Home) • [Application](Architecture) • [Services](./svc_arch.html) • [Data](./data_arch.html)
 
 
 # Administration Tools
