@@ -14,6 +14,8 @@ Configuration data are coded as editable JSON files. These are loaded to the app
 
  In Linux terms, the records are files stored either under the application directory, which resides under the user's home directory, or in shared memory. The "data" space is a directory; the "config" and "game" are its subdirectories. The "save" and "images" spaces are a subdirectories of the application directory.
 
+When it is feasible, file IO is done using asynchronous coroutines in order to minimize blocking due to physical I/O.
+
  From a design and architecture point of view, information about data can be divided into several categories:
  * [Namespaces](Namespaces)
  * [Record types](Record_Types)
