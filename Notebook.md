@@ -6,3 +6,5 @@ This section of the wiki contains a variety of notes and references regarding it
 - [Encryption](Encryption)
 - [Application Servers](App_Servers)
 - [Orchestration and Containers](Orchestration)
+- [REST and Web-based Messaging](REST)
+
