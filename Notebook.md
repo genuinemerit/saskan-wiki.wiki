@@ -8,5 +8,7 @@ This section of the wiki contains a variety of notes and references regarding it
 - [Orchestration and Containers](Orchestration)
 - [REST and Web-based Messaging](REST)
 - [Separation of Services](Separation)
+- [Python Packaging](Packaging)
+
 
 
