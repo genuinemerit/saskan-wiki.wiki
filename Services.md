@@ -18,9 +18,9 @@ There are 3 main feature sets of the services software components:
 
 Software **components** (python classes) providing those features directly call shared procedural and functional component methods (also implemented as Python classes). These include file IO and wiretap (logging and monitoring) methods, as well as a class for generating and sequencing messaging payloads.
  A given collection of service components handles one or more semantic categories referred to as **topics**. Examples of application topics:
- * Example 1
- * Example 2
- * Example 3
+ * Avatar Movement
+ * Game Time
+ * In-Game Marketplace Transactions
 
 
 Service **controller** components are the "traffic cops" for a set of message topics.
