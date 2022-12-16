@@ -1,6 +1,6 @@
 # Contents
 
 - Development Notes
-- Architecture
+- [Architecture](Architecture)
 - Game Guide
 
