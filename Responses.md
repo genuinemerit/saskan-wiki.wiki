@@ -2,6 +2,8 @@
 
 See the [Service Message Requests](Requests) section for a contextualization of the message response process flow.
 
+![](https://i.imgur.com/D3hwgmh.jpg)
+
 There are likely to be many `*_reponse.py` modules, but they all have functions in common:
 
 * **Message Expiration**>. The lifetime of a message is typically limited to a few seconds, though some might need a longer lifespan. The message expiration is set by the gateway according to the metadata defining the message and its context. There is a "sweeper" process that continually checks for expired message in the Harvest namespace and archives or deletes them.
