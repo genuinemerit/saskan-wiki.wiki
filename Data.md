@@ -6,6 +6,8 @@ Configuration data are coded as editable JSON files. These are loaded to the app
 
  Images used in GUI components are created using a variety of tools and stored as binary image files in the application "images" space.
 
+![](https://i.imgur.com/Igh3k6O.jpg)
+
  All data used during execution are stored as either pickled objects or copies of binary files in shared memory (/dev/shm) during a session and accessed as key-value data records. This includes the configuration data, the game state, images, the musicology data, the service responses and so on. Inserted or modified data which need to be persisted between sessions are converted to JSON and stored in the application "save" space.
 
  During session execution, data is organized into high-level namespaces and stored as records, using a variety of structures, with unique keys. The key includes a record type specification, a create timestamp, an expiration timestamp, and a unique identifier. Additional indexes and lists are created in-memory as needed.
