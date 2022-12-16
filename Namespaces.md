@@ -1,6 +1,6 @@
 # Namespaces
 
-At present, data is persisted to Linux shared memory (`/dev/shm`), then archived back to the application `/save` directory as needed. Data is organized into namespaces, which are directories.
+At present, data is persisted to Linux shared memory (`/dev/shm`), then archived back to the application `/save` directory as needed. Data is organized into namespaces, which are simply directories.
 
 * **config**
   + System status flags.
