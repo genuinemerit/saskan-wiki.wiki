@@ -13,8 +13,8 @@ Related social media and communications tools include a Patreon site, a Facebook
 
 # Wiki Contents
 
-- Story Guide
-- Game Guide
+- [Story Guide](Story)
+- [Game Guide](Game)
 - [Application Architecture](Architecture)
-- Development Notes
+- [Development Notes](Notebook)
 
