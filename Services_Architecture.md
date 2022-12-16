@@ -2,7 +2,7 @@
 
 See the application architecture Services page for an overview of what a [service-oriented application architecture](Services) does.
 
-The message-based services rely primarily on the Python Asyncio library. They are designed to be modular and extensible.
+The message-based services rely mainly on the Python Asyncio library to support deployment of a non-blocking architecture. They are designed to be modular and extensible.
 
 ![](https://i.imgur.com/nJPMI4N.png)
 
