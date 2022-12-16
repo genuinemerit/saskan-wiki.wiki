@@ -1,7 +1,11 @@
+![](https://i.imgur.com/FZrFUQQ.jpg)
+
 [Home](Home)
 
-[Architecture](Architecture)
+[Story Guide](Story)
 
-[Services](./svc_arch.html)
+[Game Guide](Game)
 
-[Data](./data_arch.html)
+[Application Architecture](Architecture)
+
+[Development Notes](Notebook)
