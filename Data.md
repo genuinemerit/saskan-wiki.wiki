@@ -12,9 +12,10 @@ Configuration data are coded as editable JSON files. These are loaded to the app
 
  During session execution, data is organized into high-level namespaces and stored as records, using a variety of structures, with unique keys. The key includes a record type specification, a create timestamp, an expiration timestamp, and a unique identifier. Additional indexes and lists are created in-memory as needed.
 
- In Linux terms, the records are files stored either under the application directory, which resides under the user's home directory, or in shared memory. The "data" space is a directory; the "config" and "game" are its subdirectories. The "save" and "images" spaces are a subdirectories of the application directory.
+Each record is a file stored either under the application directory, which resides under the user's home directory, or in shared memory. The "data" space is a directory; the "config" and "game" are its subdirectories. The "save" and "images" spaces are a subdirectories of the application directory.
 
-When it is feasible, file IO is done using asynchronous coroutines in order to minimize blocking due to physical I/O.
+When it is feasible, file IO is done using asynchronous coroutines in order to minimize blocking due to physical I/O. If and when it becomes useful and efficient to use a database management system, either relational or non-relational, that will be considered. Most likely candidates are SQLite and Postgres for relational data and Redis for non-relational data.
+
 
  From a design and architecture point of view, information about data can be divided into several categories:
  * [Namespaces](Namespaces)
