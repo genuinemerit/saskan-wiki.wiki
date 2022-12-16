@@ -1,6 +1,10 @@
 # Administration Tools
 
-The game and its resources are configured, monitored, and administered using a GUI interface called **Saskan Admin**. It manages the following feature sets:
+The game and its resources are configured, monitored, and administered using a GUI interface called **Saskan Admin**. 
+
+![](https://i.imgur.com/2kfjE75.jpg)
+
+It manages the following feature sets:
 
 * Help screens and manuals, written in HTML and presented in a browser
 * Design diagrams and notes, stored as PDF, also presented in a browser
