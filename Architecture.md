@@ -1,6 +1,4 @@
-# Application
-
-## Application Architecture Overview
+# Application Architecture Overview
 
 Saskantinon is mostly an event-driven, message-based collection of components, with some purely functional and procedural components.
 
