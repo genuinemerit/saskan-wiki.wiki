@@ -1,6 +1,6 @@
-[Home](Home) • [Application](Application Architecture) • [Services](./svc_arch.html) • [Data](./data_arch.html)
+[Home](Home) • [Application](Architecture) • [Services](./svc_arch.html) • [Data](./data_arch.html)
 
-* [Application Architecture](Application Architecture)
+* [Application Architecture](Architecture)
 	+ [Tech Stack](./app_stack.html)
         + [Admin Tools](./app_admin.html)+ [Services, Topics, Messages](./app_services.html)
         + [Game Play](./app_game.html)+ [Ontology](./app_ontology.html)
