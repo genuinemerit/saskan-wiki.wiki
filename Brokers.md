@@ -1,6 +1,6 @@
 # Service Brokers
 
-A Channel is a specific implementation of a type of Broker on a physical Host and Port. These terms, along with Server or Controller, are sometimes used inter-changeably. Just keep in mind that there may be multiple implementations of, for example, a Publish-Subscribe broker within the game system. Each implementation is executed ove a specific Channel (host:port) and managed by a specific Controller (`*.server.py` module). 
+A Channel is a specific implementation of a type of Broker on a physical Host and Port. These terms, along with Server or Controller, are sometimes used inter-changeably. Just keep in mind that there may be multiple implementations of, for example, a Publish-Subscribe broker within the game system. Each implementation is executed over a specific Channel (host:port) and managed by a specific Controller (`*.server.py` module). 
 
 When we think about what _kind_ of messaging interface it is, or how it _behaves_, that's when we're more likely to refer to as a broker.  Broker types are:
 
