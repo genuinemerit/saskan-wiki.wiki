@@ -1,6 +1,9 @@
 # Technology Stack
 
+Programming language: Python 3.10
 GUI engine: PyGame
+
+![](https://i.imgur.com/t2tVbt5.jpg)
 
  Backend data are managed in the style of a "not only SQL" data manager like Redis. At present this is implemented using proprietary methods. Data is stored as immutable Python objects pickled to an in-memory data space ("/dev/shm"), using a distinctive set of keys that include expiration information. Data are converted to JSON and persisted when necessary.
 
