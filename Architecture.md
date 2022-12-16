@@ -4,6 +4,8 @@ Saskantinon is mostly an event-driven, message-based collection of components, w
 
 Its GUI-level components are the admin app **Saskan Admin**, and the game itself: **Saskantinon, The Land Between Two Rivers**.
 
+![](https://i.imgur.com/6Ly8ufG.jpg)
+
 ## Architecture Topics
 * [Tech Stack](Stack)
 * [Admin Tools](Tools)
