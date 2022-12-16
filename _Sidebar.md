@@ -1,6 +1,6 @@
 [Home](Home)
 
-[Application](Architecture)
+[Architecture](Architecture)
 
 [Services](./svc_arch.html)
 
