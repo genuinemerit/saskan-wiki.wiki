@@ -1,17 +1,18 @@
-* [Application Architecture](Architecture)
-	+ [Tech Stack](./app_stack.html)
-        + [Admin Tools](./app_admin.html)+ [Services, Topics, Messages](./app_services.html)
-        + [Game Play](./app_game.html)+ [Ontology](./app_ontology.html)
-        + [Networked Data](./app_network.html)
-        + [Musicology](./app_musicology.html)
+# Application
 
-* [Services Architecture](./svc_arch.html)
-	+ [Activation](./svc_activation.html)
-        + [Monitoring](./svc_monitoring.html)
-        + [Design and Modification](./svc_design.html)
 
-* [Data Architecture](./data_arch.html)
-	+ [Namespaces](./data_namespaces.html)
-        + [Record Types](./data_record_types.html)
-        + [Record Structures](./data_record_structs.html)
+## Appliation Architecture Overview
+
+Saskantinon is mostly an event-driven, message-based collection of components, with some purely functional and procedural components.
+
+Its GUI-level components are the admin app **Saskan Admin**, and the game itself: **Saskantinon, The Land Between Two Rivers**.
+
+## Architecture Topics
+* [Tech Stack](./app_stack.html)
+* [Admin Tools](./app_admin.html)
+* [Services, Topics, Channels, Messages](./app_services.html)
+* [Procedures and Functions](./app_classes.html)
+* [Game Play](./app_game.html)
+* [Ontology](./app_ontology.html)
+* [Musicology](./app_musicology.html)
 
