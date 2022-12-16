@@ -1,1 +1,1 @@
-[Home](Home) • [Architecture](Architecture) • [Services](./svc_arch.html) • [Data](./data_arch.html)
+[Patreon](https://www.patreon.com/genuinemerit) * [Facebook](https://www.facebook.com/saskantinon) * [Discord Invite](https://discord.gg/maVcaWC) * [GitHub saskan-app](https://github.com/genuinemerit/saskan-app) * [GitHub saskan-story](https://github.com/genuinemerit/saskan-story) 
