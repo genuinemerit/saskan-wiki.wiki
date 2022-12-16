@@ -2,7 +2,7 @@
 
 Pretty much all at the level of good intentions for now...
 
-![](https://i.imgur.com/rbtT9LO.gifv)
+![](https://i.imgur.com/rbtT9LO.gif)
 
 * Game play is driven by the player's choices and by choices made by non-player characters.
  * Players are free to run multiple characters.
