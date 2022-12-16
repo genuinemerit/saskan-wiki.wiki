@@ -5,7 +5,7 @@ See the application architecture page for an overview of what a [service-oriente
 The message-based services rely primarily on the Python Asyncio library. They are designed to be modular and extensible.
 
 Main categories of software components that manage the services:
- * [Metadata](Metadata
+ * [Metadata](Metadata)
  * [Servers, Controllers](Controllers)
  * [Topics](Topics)
  * [Channels](Channels)
