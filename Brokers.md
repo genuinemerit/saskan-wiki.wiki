@@ -2,6 +2,8 @@
 
 A Channel is a specific implementation of a type of Broker on a physical Host and Port. These terms, along with Server or Controller, are sometimes used inter-changeably. Just keep in mind that there may be multiple implementations of, for example, a Publish-Subscribe broker within the game system. Each implementation is executed over a specific Channel (host:port) and managed by a specific Controller (`*.server.py` module). 
 
+![](https://i.imgur.com/0JG4jCr.jpg)
+
 When we think about what _kind_ of messaging interface it is, or how it _behaves_, that's when we're more likely to refer to as a broker.  Broker types are:
 
 * **Request-Reply**. Also called request-response, this is for handling transactional messages. A single client, for example, an Actor in the game, requests a specific type of service, for example, to move its avatar to a specific target. The response is delivered to a single client, the Actor, which is the only one who can consume the response.
