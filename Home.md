@@ -1,6 +1,8 @@
 Welcome, huum and sint alike, to the Saskantinon wiki!
 This wiki is maintained by a collective of Free Jaxen at an undisclosed location deep beneath the Southern Krunkinotto mountains, just north of the Weir Lands.
 
+![](https://i.imgur.com/rh3GrUk.jpg)
+
 It provides links to topics of interest for users, designers, developers, collaborators, contributors and testers of the Saskantinon project -- both the apps and the novel(s).
 
 GitHub repositories host the software and the writing, as well as this wiki.
