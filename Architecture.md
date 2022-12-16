@@ -10,6 +10,7 @@ Its GUI-level components are the admin app **Saskan Admin**, and the game itself
 * [Tech Stack](Stack)
 * [Admin Tools](Tools)
 * [Services, Topics, Channels, Messages](Services)
+* [Data Management](Data)
 * [Procedures and Functions](Classes)
 * [Game Play](Game)
 * [Ontology](Ontology)
