@@ -1,5 +1,5 @@
 Welcome, huum and sint alike, to the Saskantinon wiki!
-This wiki is maintained by a collective of Free Jaxen at an undisclosed location deep beneath the Southern Kruninotto mountains.
+This wiki is maintained by a collective of Free Jaxen at an undisclosed location deep beneath the Southern Krunkinotto mountains, just north of the Weir Lands.
 
 It provides links to topics of interest for users, designers, developers, collaborators, contributors and testers of the Saskantinon project -- both the apps and the novel(s).
 
