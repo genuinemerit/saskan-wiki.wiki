@@ -1,5 +1,15 @@
 # Overview of Saskantinon Ontology
 
+## Wut?
+
+Ontology refers in a general sense to a system for defining the meaning of things. It can have a philosophical flavor as well as a technical flavor. 
+
+Since my background is in data design and data architecture for large-scale financial systems, my traditional go-to method of data design was to use entity-relationship diagrams. It is a nice technique that can help think through any number of design questions.
+
+Here is an early prototype of an [ER chart for defining Saskantinon game data](https://raw.githubusercontent.com/genuinemerit/saskan-wiki/master/SaskanWiki/Architecture/Bow_Diagrams.pdf).
+
+## Formal Ontologies
+
 Rather than an entity-relationship diagram, the underlying data structures and concepts for the Saskan Game and its architecture are defined in a formal ontology. The intention is to work out a set of definitions, concepts, and meanings that might be appropriate for any game world of this type. The ontology is a work in progress, and is not yet complete.
  Ideally one or more schemas generated from the ontology will be used to define the data structures and relationships in the data namespaces.
 
