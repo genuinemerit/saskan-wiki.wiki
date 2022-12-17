@@ -2,7 +2,7 @@
 
 The story tentatively titled "Saskantinon: Land Between The Rivers" is a sci-fi epic set in the distant future on a planet similar to Earth.
 
-It features a sexy scientist who is being persecuted for his "heretical" ideas about how to save the sentient beings of the lands from perishing due to the problems they are having with a dearth of pollinators.
+It features a sexy scientist who is being persecuted for his heretical ideas about how to save the sentient beings of the lands from perishing by re-discovering the birds and the bees.
 
 ![](https://i.imgur.com/Y4sM4BW.jpg)
 
