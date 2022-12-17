@@ -33,7 +33,7 @@ The Lands are threatened from all directions. Shadowy monsters pouring down over
 
 
 
-In the rebel district of a harbor town, an old dog walks into a bar, orders a round of s'lah, and asks to talk to the proprietor....
+In the rebel district of a harbor town, an old dog walks into a bar, orders a round of _s'lah_, and asks to talk to the proprietor....
 
 
 
