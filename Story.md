@@ -37,8 +37,25 @@ In the rebel district of a harbor town, an old dog walks into a bar, orders a ro
 
 
 
+## Writing
 
+- Working out the plot, characters, places, action, story-arcs and so on using Scrivener. 
+- It is backed up to the [GitHub saskan-story repo](https://github.com/genuinemerit/saskan-story)
+- Other materials relevant to the story are versioned there as well -- artwork, notes, sound files
+- Story cards have been laid out for approximately 30 "scenes" broken out into 3 "acts"
+- Working hard to make sure the following are in place for every scene before doing too much expository writing:
+  - Understand the main conflict
+  - Outline the main events in the scene
+  - Know how the scene will finish
+  - Understand how the scene fits into the overall timeline/story arcs. Have a sense of its continuity fit.
+  - Make sure every scene...
+     - Has something beautiful
+     - Has something humorous
+     - Tells a truth
+     - Delivers an emotional or intellectual or aesthetic impact. Make the reader care.
 
+ 
+     
 
 
 
