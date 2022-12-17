@@ -4,6 +4,8 @@ The story tentatively titled "Saskantinon: Land Between The Rivers" is a sci-fi 
 
 It features a sexy scientist who is being persecuted for his "heretical" ideas about how to save the sentient beings of the lands from perishing due to the problems they are having with a dearth of pollinators.
 
+![](https://i.imgur.com/Y4sM4BW.jpg)
+
 ## Background
 
 This world experienced a major catastrophe approximately 5,000 years ago.  Much life was wiped out. Among the survivors were (semi-)intelligent machines, as well as some humans and members other species, but their chances for survival were slim.
