@@ -37,7 +37,9 @@ In the rebel district of a harbor town, an old dog walks into a bar, orders a ro
 
 
 
-## Writing
+## Writing Methods and Guidelines
+
+### Outline / Story Board
 
 - Working out the plot, characters, places, action, story-arcs and so on using Scrivener. 
 - It is backed up to the [GitHub saskan-story repo](https://github.com/genuinemerit/saskan-story)
@@ -53,6 +55,38 @@ In the rebel district of a harbor town, an old dog walks into a bar, orders a ro
      - Has something humorous
      - Tells a truth
      - Delivers an emotional or intellectual or aesthetic impact. Make the reader care.
+
+### Be Cinematic
+
+- Include excitement in the first reel
+- Introduce most if not all main characters in Act One
+- Introduce an interesting twist in the second part of Act Two, as action starts to lag
+- Make sure Act Two starts with a big problem for the hero/protagonist(s). Make it a big moment.
+- Introduce a new, even worse problem in Act Two
+- Find and eliminate any holes in the story board - where nothing happens or it doens't fit the overall flow
+- Insert "booster rocket" moments/scenes where things start to lag
+- Include "call backs" - an innocent, minor detail that turns into an important plot element later on
+- Imagine a simple log-line and the movie poster. Can I describe the whole thing in a brief statement? What is the essential image?
+
+### Good Writing
+
+- Master subtext and exposition. What is left unsaid. What is implied. The subtle, wry comment.
+- Avoid dry descriptions, boring expositions.
+- Don't tell me what a character is thinking or feeling. Show me.
+- Understand the emotional rise and fall of the overall story arc and of each its sub-parts.
+  - The rise and fall is good-fortune and ill-fortune across time
+  - Act One is an Oediupus/Daedelus tale. Multiple small falls. Punishment for flying too high.
+  - Act Two has an overall "Man in a Hole" trajectory (fall, then rise) with a Cinderalla start (rise, fall, rise)
+  - Act Three is straight-up Cinderalla (everybody's favorite). The fall is hard, from every direction. Just when think we're winning, fall again. Then rise to victory. Then the canonical sci-fi ending...
+- Use clues and canonical images to describe places, settings, not one-dimensional photography.
+- Don't be afraid to be light-hearted
+- Don't be afraid to be primal -- sex, survival, hunger, revenge are all good. Primal energy will sell the story to a mass audience. 
+- Jungian archetypes matter. Use them. Read Jung and Joseph Campbell. Also Stephen Fry's book on Greek myths.
+- Sleepy, inactive heros are boring, as are "special effects" heros.
+- If I can't describe who the hero is, how/why they are active and emotionally engaged, how they develop -- that's a problem.
+
+
+
 
  
      
