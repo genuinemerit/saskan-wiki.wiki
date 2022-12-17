@@ -17,7 +17,7 @@ At the same time, humans began migrating towards areas known to be safer for hum
 Those retaining all or mostly human DNA are referred to as the "huum". Those with mixed DNA, some of whom are visibly distinct from huum, some of whom are not, are called "sints".  The existence of machine-based life remains occluded for the vast majority of blood-and-flesh populations. 
 
 
-Life remains exceedingly difficult and harsh. Agriculture is extremely manually-intensive, as all pollinating must be done by hand. There are no flying creatures of any kind.  Some powerful Authorities say that such things, if they ever existed, were wiped out due to their evil nature.  Bands of unsettled huum, sints and who-knows-what pose a constant threat at the borders of the Lands. Much ancient knowledge was lost and forgotten. Attempts at recovering the old ways, or developing solutions outside the imagination of the Authorities, or that have been judged too dicey to allow by the Agency, are stifled. 
+Life remains exceedingly difficult and harsh. Agriculture is extremely manually-intensive, as all pollinating must be done by hand. There are no flying creatures of any kind in the Saskantinon Enclosure.  Some powerful Authorities say that such things, if they ever existed, were wiped out due to their evil nature.  Bands of unsettled huum, sints and who-knows-what pose a constant threat at the borders of the Lands. Much ancient knowledge was lost and forgotten. Attempts at recovering the old ways, or developing solutions outside the imagination of the Authorities, or that have been judged too dicey to allow by the Agency, are stifled. 
 
 
 ## Action
