@@ -13,3 +13,4 @@ This section of the wiki contains a variety of notes and references regarding it
 - [Git Submodules](Submodules)
 - [Unit Testing](Unit_Tests)
 - [PyGame Notes and References](PyGame)
+- [Authorization and Authentication](AuthAuth)
