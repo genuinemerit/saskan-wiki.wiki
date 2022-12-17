@@ -84,12 +84,5 @@ In the rebel district of a harbor town, an old dog walks into a bar, orders a ro
 - Jungian archetypes matter. Use them. Read Jung and Joseph Campbell. Also Stephen Fry's book on Greek myths.
 - Sleepy, inactive heros are boring, as are "special effects" heros.
 - If I can't describe who the hero is, how/why they are active and emotionally engaged, how they develop -- that's a problem.
-
-
-
-
- 
-     
-
-
+- Write well. Write good sentences. The Palahniuk and LeGuinn books on good writing are well worth the time. 
 
