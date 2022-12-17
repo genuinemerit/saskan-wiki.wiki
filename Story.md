@@ -26,7 +26,7 @@ Life remains exceedingly difficult and harsh. Agriculture is extremely manually-
 A new song is being sung. One that carries of promise of redemption from suffering for both huum and sint. Some Authorities are not pleased.
 
 
-New ideas are being put forward.  Even one that claims there is more life on this world than previously known, and that these long-hidden life-forms know the secret of flight.  Some Authorities call this it heresy to attempt to fly towards the Sun.
+New ideas are being put forward.  Even one that claims there is more life on this world than previously known, and that these long-hidden life-forms know the secret of flight.  Some Authorities say it heresy to attempt to fly towards the Sun.
 
 
 The Lands are threatened from all directions. Shadowy monsters pouring down over the eastern mountains. Barbarian attacks from the north are on the increase.  Deadly forces are stirring in the western mountains too.  All of the Authorities are calling for a general mobilization.
