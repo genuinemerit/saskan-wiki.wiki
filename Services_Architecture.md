@@ -21,5 +21,5 @@ Main categories of software components that manage the services:
  * [Monitoring](Monitoring)
 
 
-Click here for a [diagram of the Saskan services architecture](https://github.com/genuinemerit/saskan-wiki/blob/9d5db45ce4576e6976c851f2967142f3aa0f03cc/SaskanWiki/Architecture/app_architecture.pdf).
+Click here for a [diagram of the Saskan services architecture](https://raw.githubusercontent.com/genuinemerit/saskan-wiki/9d5db45ce4576e6976c851f2967142f3aa0f03cc/SaskanWiki/Architecture/app_architecture.pdf).
  
